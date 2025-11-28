@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+google-generativeai
+pydantic
+python-dotenv
+pillow
+opencv-python-headless
+numpy
